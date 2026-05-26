@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\fileprocessorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:fileprocessorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\filemonitorprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:filemonitorprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\dpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:dpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|d:\\workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\dpc\u7A0B\u5E8F\\\u91CD\u6784dpc\\\u91CD\u6784dpc\\dpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{817FEA06-1DDA-4D8B-AB43-DB97360A4D9B}|\u91CD\u6784DPC.csproj|solutionrelative:dpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DPC.cs",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\DPC.cs",
+              "RelativeDocumentMoniker": "DPC.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\DPC.cs",
+              "RelativeToolTip": "DPC.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T07:28:05.212Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:43:30.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileProcessorHelper.cs",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\FileProcessorHelper.cs",
+              "RelativeDocumentMoniker": "FileProcessorHelper.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\FileProcessorHelper.cs",
+              "RelativeToolTip": "FileProcessorHelper.cs",
+              "ViewState": "AgIAACACAAAAAAAAAAAcwDACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T07:23:46.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DPC.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\DPC.cs",
+              "RelativeDocumentMoniker": "DPC.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\DPC.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "DPC.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T06:29:24.369Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileMonitorProcessor.cs",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\FileMonitorProcessor.cs",
+              "RelativeDocumentMoniker": "FileMonitorProcessor.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\FileMonitorProcessor.cs",
+              "RelativeToolTip": "FileMonitorProcessor.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwDMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T07:26:58.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "config.cs",
+              "DocumentMoniker": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\config.cs",
+              "RelativeDocumentMoniker": "config.cs",
+              "ToolTip": "D:\\Workspace\\\u5B9E\u65BD\u8D44\u6599\\work\\\u5C0F\u63D2\u4EF6\\DPC\u7A0B\u5E8F\\\u91CD\u6784DPC\\\u91CD\u6784DPC\\config.cs",
+              "RelativeToolTip": "config.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAA2wBYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T07:23:43.169Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
